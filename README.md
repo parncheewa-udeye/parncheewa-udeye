@@ -2,7 +2,7 @@
 
 # Hi, I'm Parncheewa 👋
 
-<img src="assets/data-bars.svg" width="360" alt="Animated bar chart" />
+<img src="data-bars.svg" width="360" alt="Animated bar chart" />
 
 </div>
 
