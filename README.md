@@ -35,5 +35,5 @@ I enjoy the full data workflow: cleaning raw data in Python, modeling and queryi
 |---|---|---|
 | [Thai Stock Sectors & Interest Rate Cycles](https://github.com/parncheewa-udeye/thai-stocks-interest-rates) | How Thai stock sectors performed across Bank of Thailand rate cycles (2019–2026), with a 4-page Power BI dashboard | Python, SQL Server, Power BI |
 | [Road Traffic Injury Analysis](https://github.com/Nadhsikarn/thailand-road-injury-analysis) | ~3M injury records: severity prediction and big-data analysis (team project) | PySpark, Databricks, scikit-learn |
-| [Steam Review Classification]([LINK](https://github.com/parncheewa-udeye/steam-review-classification.git)) | Predicting positive vs negative game reviews (team project) | Python, pandas, scikit-learn |
-| [LC2 Room Booking System]([LINK](https://github.com/parncheewa-udeye/LC2-Room-Booking-System.git)) | Room booking web app; I built the sign-in and approval pages (team project) | JavaScript, HTML, CSS |
+| [Steam Review Classification](ttps://github.com/parncheewa-udeye/steam-review-classification) | Predicting positive vs negative game reviews (team project) | Python, pandas, scikit-learn |
+| [LC2 Room Booking System](https://github.com/parncheewa-udeye/LC2-Room-Booking-System) | Room booking web app; I built the sign-in and approval pages (team project) | JavaScript, HTML, CSS |
